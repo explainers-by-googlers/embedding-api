@@ -1,12 +1,15 @@
 <pre class='metadata'>
-Title: The TODO API
-Shortname: todo
+Title: Built-in Embedding API
+Shortname: embedding-api
 Level: None
 Status: w3c/UD
-Repository: explainers-by-googlers/todo-your-repo-name
-URL: https://explainers-by-googlers.github.io/todo-your-repo-name
+Repository: explainers-by-googlers/embedding-api
+URL: https://explainers-by-googlers.github.io/embedding-api
 Editor: TODO: Your Name, Google https://google.com, TODO@google.com
-Abstract: TODO: A short description of your spec, one or two sentences.
+Abstract: A Web Platform API for generating vector embeddings of text on-device
+Abstract: using a browser-provided model, enabling private, low-latency semantic
+Abstract: features (such as semantic search, retrieval-augmented generation, and
+Abstract: content classification) without relying on cloud-based embedding services.
 Markup Shorthands: markdown yes, css no
 Complain About: accidental-2119 yes, missing-example-ids yes
 Assume Explicit For: yes
@@ -20,9 +23,4 @@ Include Can I Use Panels: yes
 Introduction {#intro}
 =====================
 
-For now, see the <a href=[REPOSITORYURL]>explainer</a>.
-
-See [https://garykac.github.io/procspec/](https://garykac.github.io/procspec/),
-[https://dlaliberte.github.io/bikeshed-intro/index.html](https://dlaliberte.github.io/bikeshed-intro/index.html),
-and [https://speced.github.io/bikeshed/](https://speced.github.io/bikeshed/) to get started on your
-specification.
+For now, see the <a href="https://github.com/explainers-by-googlers/embedding-api">explainer</a>.
