@@ -165,7 +165,9 @@ semanticEmbedder.destroy();
 // Store the vectors in a local vector database (e.g., IndexedDB)
 for (let i = 0; i < batchResult.embeddings.length; i++) {
   const vector = batchResult.embeddings[i].values;
-  const tokenCount = batchResult.embeddings[i].statistics.tokenCount;
+  // `statistics` is a proposed future addition (see "Input Mapping and
+  // Truncation"), so guard access until it ships.
+  const tokenCount = batchResult.embeddings[i].statistics?.tokenCount;
   await myLocalVectorDB.insert({
     text: passages[i],
     embedding: vector,
@@ -252,7 +254,7 @@ backwards compatibility for early adopters.
   ],
   // Future extensibility for model compatibility:
   metadata: {
-    embeddingSpace: "embeddinggemma-300m" 
+    embeddingSpace: "embeddinggemma-300m",
     maxInputTokens: 2048
   }
 }
